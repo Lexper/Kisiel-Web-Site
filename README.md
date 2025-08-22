@@ -8,10 +8,7 @@
 ## İçindekiler  
 - [Özellikler](#özellikler)  
 - [Dosya Yapısı](#dosya-yapısı)  
-- [Kurulum ve Çalıştırma](#kurulum-ve-%C3%A7al%C4%B1%C5%9Ft%C4%B1rma)  
-- [Kullanılan Teknolojiler](#kullan%C4%B1lan-teknolojiler)  
 - [Özelleştirme](#%C3%B6zelle%C5%9Ftirme)  
-- [Katkıda Bulunma](#katk%C4%B1da-bulunma)  
 - [Lisans](#lisans)
 
 ---
