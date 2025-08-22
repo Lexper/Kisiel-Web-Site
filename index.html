@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arda - Web Geliştirici, Backend Geliştirici ve Problem Çözücü. PHP, Laravel, JavaScript ve daha fazlasıyla modern web çözümleri.">
+    <meta name="keywords" content="web geliştirici, backend geliştirici, php, laravel, javascript, python">
+    <meta name="author" content="Lexper & Arda">
+    <title>Lexper & Arda</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <canvas id="matrix"></canvas>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">Lexper</div>
+            <ul class="nav-links">
+                <li><a href="#home">Ana Sayfa</a></li>
+                <li><a href="#about">Hakkımda</a></li>
+                <li><a href="#projects">Projeler</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+    <div class="container" id="home">
+        <div class="typing-container">
+            <h1 id="typing-text"></h1>
+        </div>
+    </div>
+
+    <div class="about-section" id="about">
+        <div class="about-left">
+            <div class="info-box">
+                <h2>Kişisel Bilgiler</h2>
+                <div class="info-item">
+                    <span class="label">İsim:</span>
+                    <span class="value">Arda</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Yaş:</span>
+                    <span class="value">19</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Programlama Dilleri:</span>
+                    <span class="value">PHP, LARAVEL, HTML, CSS, JavaScript, Python</span>
+                </div>
+                <div class="social-media">
+                    <h3>Sosyal Medya Hesapları</h3>
+                    <div class="social-icons">
+                        <a href="https://instagram.com/your-username" target="_blank" class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://t.me/your-username" target="_blank" class="social-icon">
+                            <i class="fab fa-telegram"></i>
+                        </a>
+                        <a href="https://twitter.com/your-username" target="_blank" class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://linkedin.com/in/your-username" target="_blank" class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="about-right">
+            <div class="avatar-container">
+                <img src="lexper.webp" alt="Profil Resmi" class="avatar">
+            </div>
+        </div>
+    </div>
+
+    <div class="projects-section" id="projects">
+        <h2>Projelerimiz</h2>
+        <div class="hourglass-container">
+            <div class="hourglass">
+                <div class="top-sand"></div>
+                <div class="middle"></div>
+                <div class="bottom-sand"></div>
+                <div class="matrix-sand"></div>
+            </div>
+        </div>
+        <p class="coming-soon">Yakında - Yeni Projeler Burada Olacak</p>
+    </div>
+
+
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 Lexper & Arda. Tüm hakları saklıdır.</p>
+            <div class="footer-social">
+                <a href="https://instagram.com/your-username" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://t.me/your-username" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://twitter.com/your-username" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://linkedin.com/in/your-username" target="_blank"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="scrollToTop" class="scroll-to-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+    <script src="title.js"></script>
+    <script src="image-changer.js"></script>
+    <!-- <script>
+        let lastWidth = window.innerWidth;
+        let lastHeight = window.innerHeight;
+
+        window.addEventListener('resize', function() {
+            const currentWidth = window.innerWidth;
+            const currentHeight = window.innerHeight;
+
+            if (currentWidth !== lastWidth || currentHeight !== lastHeight) {
+                window.location.href = 'https://www.youtube.com/embed/ZxCSTRxfqKc?si=Y-y_3jpXVYgadGyy&autoplay=true';
+            }
+
+            lastWidth = currentWidth;
+            lastHeight = currentHeight;
+        });
+    </script> -->
+</body>
+
+</html>
