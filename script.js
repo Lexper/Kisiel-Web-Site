@@ -131,7 +131,6 @@ document.addEventListener('DOMContentLoaded', function() {
     const sections = document.querySelectorAll('section[id], div[id]');
     const navItems = document.querySelectorAll('.nav-links a');
 
-    // Yukarı çıkma butonu
     window.addEventListener('scroll', function() {
         if (window.pageYOffset > 300) {
             scrollToTopBtn.classList.add('visible');
@@ -168,7 +167,6 @@ document.addEventListener('DOMContentLoaded', function() {
         navLinks.classList.toggle('active');
     });
 
-    // Menü linklerine tıklandığında menüyü kapat ve scroll pozisyonunu ayarla
     document.querySelectorAll('.nav-links a').forEach(link => {
         link.addEventListener('click', function(e) {
             e.preventDefault();
@@ -189,6 +187,3 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     });
 });
-
-    // S
-    // Sayfa yüklendiğinde varsayılan olarak "home" menüsünü aktif etayfa yüklendiğinde scroll pozisyonunu kontrol et
