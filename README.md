@@ -1,4 +1,4 @@
-# Kisiel-Web-Site
+# Kisisel-web-sitesi
 
 **Açıklama**  
 “Kendinizi Hacker Gibi Hissedebiliceğiniz Kişisel Web Sitesi Taslağı” – soyut bir hacker havası yakalamak isteyenler için hazırlanmış, sade ama etkileyici bir kişisel web sitesi şablonudur.
