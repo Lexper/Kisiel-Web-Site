@@ -19,7 +19,6 @@ body {
     font-family: 'Courier New', monospace;
 }
 
-/* Kaydırma çubuğu stilleri */
 ::-webkit-scrollbar {
     width: 10px;
 }
@@ -39,7 +38,6 @@ body {
     box-shadow: 0 0 15px #0f0;
 }
 
-/* Firefox için kaydırma çubuğu */
 * {
     scrollbar-width: thin;
     scrollbar-color: #0f0 rgba(0, 0, 0, 0.8);
@@ -229,7 +227,6 @@ canvas {
     text-shadow: 0 0 10px #0f0;
 }
 
-/* Mobil Görünüm için Medya Sorguları */
 @media screen and (max-width: 768px) {
     .about-section {
         flex-direction: column;
@@ -278,7 +275,6 @@ canvas {
     }
 }
 
-/* Daha küçük ekranlar için ek düzenlemeler */
 @media screen and (max-width: 480px) {
     #typing-text {
         font-size: 1.5rem;
@@ -309,7 +305,6 @@ canvas {
     }
 }
 
-/* Yatay mod için düzenlemeler */
 @media screen and (max-height: 600px) and (orientation: landscape) {
     .about-section {
         margin-top: 20vh;
@@ -442,7 +437,6 @@ canvas {
     }
 }
 
-/* Mobil görünüm için kum saati düzenlemesi */
 @media screen and (max-width: 768px) {
     .hourglass-container {
         width: 150px;
@@ -463,7 +457,6 @@ img {
     user-drag: none;
 }
 
-/* Navbar Stilleri */
 .navbar {
     position: fixed;
     top: 0;
@@ -606,7 +599,6 @@ html {
     box-shadow: 0 0 20px rgba(0, 255, 0, 0.5);
 }
 
-/* İletişim Formu Stilleri */
 .contact-section {
     position: relative;
     z-index: 2;
@@ -779,7 +771,6 @@ html {
     transform: translateX(5px);
 }
 
-/* Mobil görünüm için iletişim formu düzenlemeleri */
 @media screen and (max-width: 768px) {
     .contact-section {
         padding: 2rem 1rem;
@@ -802,4 +793,5 @@ html {
     .submit-btn {
         padding: 1rem 2rem;
     }
+
 }
